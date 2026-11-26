@@ -1,0 +1,25 @@
+{
+  "name": "ribodeck",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A spherical glass bioreactor with one living cell inside, built in code and running live in three.js: the cell reads mRNA, folds the chain and ships it out, on a 25 second loop.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "setup": "npm install && npx playwright install chromium",
+    "build": "node tools/build.mjs",
+    "dev": "node tools/build.mjs --dev",
+    "capture": "node tools/capture.mjs",
+    "plates": "node tools/plates.mjs",
+    "sound": "python3 sound/synth.py"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.0",
+    "@fontsource/jetbrains-mono": "5.3.0",
+    "esbuild": "0.28.2",
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "playwright": "1.65.1"
+  }
+}
